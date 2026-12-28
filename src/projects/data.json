@@ -1,0 +1,18 @@
+{
+  "site": {
+    "brand": "Tacos Don Beto MID",
+    "logo": "/brief/logo.jpg",
+    "initials": "DB",
+    "type": "Taquería estilo Jalisco",
+    "city": "Mérida, Yucatán",
+    "phone": "999 203 1930",
+    "whatsapp": "https://wa.me/5219992031930?text=Hola%20Tacos%20Don%20Beto%2C%20vi%20su%20p%C3%A1gina%20y%20quiero%20el%20men%C3%BA%20/%20horario.",
+    "call": "tel:+5219992031930",
+    "family": "service"
+  },
+  "lead": "Obras reales ejecutadas por nuestro equipo.",
+  "projects": [],
+  "categories": [],
+  "stats": [],
+  "registries": []
+}

@@ -1,0 +1,147 @@
+{
+  "site": {
+    "brand": "Tacos Don Beto MID",
+    "logo": "/brief/logo.jpg",
+    "initials": "DB",
+    "type": "Taquería estilo Jalisco",
+    "city": "Mérida, Yucatán",
+    "phone": "999 203 1930",
+    "whatsapp": "https://wa.me/5219992031930?text=Hola%20Tacos%20Don%20Beto%2C%20vi%20su%20p%C3%A1gina%20y%20quiero%20el%20men%C3%BA%20/%20horario.",
+    "call": "tel:+5219992031930",
+    "family": "service",
+    "hours": "Viernes y sábado 5:00 p.m. – 12:00 a.m. · Domingo 5:00 p.m. – 11:30 p.m. · Lunes a jueves cerrado"
+  },
+  "note": "Precios del menú fotografiado en el puesto. Confírmalos en el local o por WhatsApp.",
+  "menu": [
+    {
+      "group": "Tacos",
+      "items": [
+        {
+          "name": "Sirloin",
+          "price": 38,
+          "note": ""
+        },
+        {
+          "name": "Chorizo",
+          "price": 38,
+          "note": ""
+        },
+        {
+          "name": "Campechano",
+          "price": 38,
+          "note": ""
+        },
+        {
+          "name": "Cachete",
+          "price": 38,
+          "note": ""
+        },
+        {
+          "name": "Cabeza surtida",
+          "price": 38,
+          "note": ""
+        },
+        {
+          "name": "Ojo",
+          "price": 38,
+          "note": ""
+        },
+        {
+          "name": "Cartílago",
+          "price": 38,
+          "note": ""
+        },
+        {
+          "name": "Labio",
+          "price": 45,
+          "note": ""
+        },
+        {
+          "name": "Lengua",
+          "price": 55,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "group": "Con queso",
+      "items": [
+        {
+          "name": "Sencilla",
+          "price": 32,
+          "note": ""
+        },
+        {
+          "name": "Sirloin",
+          "price": 50,
+          "note": ""
+        },
+        {
+          "name": "Chorizo",
+          "price": 50,
+          "note": ""
+        },
+        {
+          "name": "Cachete",
+          "price": 50,
+          "note": ""
+        },
+        {
+          "name": "Labio",
+          "price": 55,
+          "note": ""
+        },
+        {
+          "name": "Taco de chile relleno",
+          "price": 55,
+          "note": "De queso y carne a tu elección"
+        },
+        {
+          "name": "Lengua",
+          "price": 65,
+          "note": ""
+        },
+        {
+          "name": "Vampiro",
+          "price": 50,
+          "note": ""
+        },
+        {
+          "name": "Taquiqueso",
+          "price": 95,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "group": "Bebidas",
+      "items": [
+        {
+          "name": "Agua purificada 500 ml",
+          "price": 20,
+          "note": ""
+        },
+        {
+          "name": "Aguas naturales 500 ml",
+          "price": 25,
+          "note": "Crema de coco, limón con chía, jamaica, maracuyá, pepino hierbabuena, frutos rojos, limonada rosa, naranja agria, horchata, mango"
+        },
+        {
+          "name": "Refrescos 500 ml",
+          "price": 30,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "group": "Postres",
+      "items": [
+        {
+          "name": "Postres",
+          "price": 35,
+          "note": ""
+        }
+      ]
+    }
+  ]
+}
